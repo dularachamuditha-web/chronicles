@@ -37,3 +37,7 @@ If you are replacing an older copy and the install fails, save a backup from Set
 ## Feedback
 
 This is a project I am still learning from. If you find a bug or have an idea, please open an issue. I would be glad to hear it.
+
+##email
+
+sadularachamuditha@gmail.com
